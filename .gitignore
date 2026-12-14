@@ -1,0 +1,54 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+сheckpoints/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Testing / linting ----
+.pytest_cache/
+.pytest_cache*/
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# ---- PixelWars runtime artefacts ----
+# Checkpoints, replays, exported weights and training history are produced by
+# running the project, not authored by hand. Keep the folders out of git but
+# keep their .gitkeep placeholders so the layout is obvious.
+checkpoints/
+checkpoints/**
+!checkpoints/.gitkeep
+*.npz
+*.jsonl
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Scratch ----
+.tmp/
+tmp/
+*.log
